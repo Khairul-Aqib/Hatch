@@ -1,0 +1,14 @@
+[
+  {
+    "id": "store",
+    "apk": "../app/build/outputs/apk/debug/app-debug.apk",
+    "icon": "icon.png",
+    "notes": "../store-notes.txt"
+  },
+  {
+    "id": "myapp",
+    "apk": "../../MyApp/app/build/outputs/apk/release/app-release.apk",
+    "icon": "../../MyApp/icon.png",
+    "notes": "../../MyApp/store-notes.txt"
+  }
+]
